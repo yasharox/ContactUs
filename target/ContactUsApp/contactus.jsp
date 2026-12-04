@@ -7,7 +7,9 @@
     <meta charset="UTF-8">
     <title>Contact Us</title>
 
-    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet"
+      href="${pageContext.request.contextPath}/css/style.css">
 </head>
 
 <body>
